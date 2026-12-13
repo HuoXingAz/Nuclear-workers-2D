@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { setLocale, useLocale } from './i18n';
+import { setLocale, t, useLocale } from './i18n';
 import TopBar from './components/TopBar';
 import PlantScene from './components/PlantScene';
 import CrisisBanner from './components/CrisisBanner';
@@ -167,6 +167,28 @@ export default function App() {
         />
 
         <EventLog logs={logs} />
+
+        <footer className="flex flex-col items-center justify-between gap-3 rounded-2xl border border-slate-800/90 bg-slate-900/70 px-5 py-3.5 text-xs text-slate-400 sm:flex-row">
+          <span>{t('app.feedbackTitle')}</span>
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="https://github.com/HuoXingAz/Nuclear-workers-2D"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-xl border border-slate-700 bg-slate-800/80 px-3 py-1.5 font-semibold text-slate-300 transition hover:border-slate-500 hover:text-white"
+            >
+              ⭐ {t('app.repoLinkLabel')}
+            </a>
+            <a
+              href="https://github.com/HuoXingAz/Nuclear-workers-2D/issues"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-xl border border-lime-400/50 bg-lime-400/15 px-3.5 py-1.5 font-bold text-lime-200 transition hover:border-lime-300 hover:bg-lime-400/25 active:scale-95"
+            >
+              {t('app.feedbackBtn')}
+            </a>
+          </div>
+        </footer>
       </main>
 
       <EndingModal

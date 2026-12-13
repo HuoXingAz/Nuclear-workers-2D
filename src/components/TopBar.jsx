@@ -107,8 +107,18 @@ export default function TopBar({
                     : t('app.standbyBadge')}
               </span>
             </div>
-            <p className="mt-0.5 text-xs text-slate-400">
-              {t('app.subtitle')} · {t('app.autosaveHint')}
+            <p className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-400">
+              <span>
+                {t('app.subtitle')} · {t('app.autosaveHint')}
+              </span>
+              <a
+                href="https://github.com/HuoXingAz/Nuclear-workers-2D/issues"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-md border border-slate-700/80 bg-slate-800/70 px-1.5 py-0.5 text-[11px] font-medium text-lime-300 transition hover:border-lime-400/60 hover:bg-lime-400/10 hover:text-lime-200"
+              >
+                💬 {t('app.feedbackShort')}
+              </a>
             </p>
           </div>
         </div>
