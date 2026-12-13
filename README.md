@@ -2,6 +2,8 @@
 
 **English** | [简体中文](./README.zh-CN.md)
 
+🌐 **Play Online Now**: **[https://nuclearworkers2d.996514.xyz](https://nuclearworkers2d.996514.xyz)**
+
 A darkly satirical 2D incremental / clicker management web game where you clock in as the overworked operator of the fictional **Bay #7 Nuclear Power Plant**. Start from a rusty hand-crank reactor, handle surging nuclear wastewater across three wildly different routes, dodge regulatory raids, survive absurd plant incidents, and race toward four distinct endings!
 
 > **Disclaimer**: All characters, facilities, organizations, and events in this game are 100% fictional and created solely for satirical entertainment.
